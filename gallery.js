@@ -193,21 +193,20 @@ groups.sort((a, b) => {
 // Pure release-date order, kept for the "Grouped by model" view (pins don't apply there).
 const chronological = [...groups];
 
-// Manual placement overrides applied after the chronological sort.
-const pinnedPositions = { 'Claude Fable 5': 1 };
-Object.entries(pinnedPositions).forEach(([model, position]) => {
+// User-requested opening lineup; remaining models retain release-date order.
+const openingModels = [
+  'Claude Opus 5.5',
+  'Claude Fable 5',
+  'GPT-6.3 Astra',
+  'Claude Fable 5.1',
+  'GPT-6 Astra'
+];
+openingModels.forEach((model, position) => {
   const index = groups.findIndex((group) => group.model === model);
   if (index === -1) return;
   const [group] = groups.splice(index, 1);
   groups.splice(position, 0, group);
 });
-// Keep the user-requested entry immediately after Fable 5.1.
-const sol61Index = groups.findIndex((group) => group.model === 'GPT-Sol 6.1');
-if (sol61Index !== -1) {
-  const [sol61] = groups.splice(sol61Index, 1);
-  const fable51Index = groups.findIndex((group) => group.model === 'Claude Fable 5.1');
-  groups.splice(fable51Index === -1 ? groups.length : fable51Index + 1, 0, sol61);
-}
 
 const releaseDateFormat = new Intl.DateTimeFormat('en-AU', {
   day: 'numeric', month: 'short', year: 'numeric', timeZone: 'UTC'
