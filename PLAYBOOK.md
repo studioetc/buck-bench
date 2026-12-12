@@ -46,3 +46,11 @@ After each run: move everything in `~/Dev/buck` out, leave the folder empty, del
 4. Update the model and output counts in `index.html`.
 5. Record provenance (session ID, model, effort, SHA-256) in `research/black-buck-inventory/inventory.json` and its README.
 6. Check desktop, mobile, version switching and output links.
+
+## 3. Archive and publish
+
+1. Copy the original JSONL into `sessions/<entry-id>/` and update `sessions/manifest.json` with session IDs, original and copied paths, model, effort, SHA-256 and matching evidence. For a fork, preserve the parent JSONL too. `sessions/` is intentionally gitignored and stays local.
+2. Preserve each HTML version unchanged in its own raw entry folder. List v1 first in `artifacts` so button 1 is the default, then v2. Record follow-up prompts and any restoration limitations in the inventory.
+3. Capture each entry at 1440×900 and check desktop, mobile, version switching, screenshots and output links.
+4. Stage only this addition and its metadata. Preserve unrelated working-tree changes. Commit and push `main` to `origin`.
+5. Verify GitHub Pages serves the new gallery data, both outputs and screenshots at https://studioetc.github.io/buck-bench/. Report that URL after verification.

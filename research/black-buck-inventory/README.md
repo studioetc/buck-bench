@@ -204,3 +204,10 @@ Search covered artifact filenames and content in Documents, Dev and Downloads; s
 Machine-readable details, hashes, original session paths, timestamps, archive manifests and supporting subagent model IDs are in [inventory.json](inventory.json).
 
 TL;DR: 18 simulation artifacts retained, including the user-confirmed GPT-Sol 6.1 entry.
+
+## GPT-6.3 Astra — added 13 December 2026
+
+- `astra63-v1`: restored original map simulation, default button 1.
+- `astra63-v2`: cinematic 3D follow-up, button 2.
+- Codex Desktop 0.177.1, gpt-6.3-astra, high effort, 12 December 2026 (Melbourne). Initial prompt differs from the shared prompt only in its skills/subagents sentence: “Don’t use subagents and keep skill to esential like checking via browser.” V2 follows a request for a richer, higher-fidelity result. V1 was restored from the original build commands in a fork; byte equality with the overwritten original is not independently established.
+- Both original JSONLs are copied unchanged into the gitignored `sessions/astra63/`; session IDs and output SHA-256 hashes are recorded in `inventory.json`.

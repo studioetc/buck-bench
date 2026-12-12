@@ -4,6 +4,78 @@
   "scope": "Local inventory of simulations created in-session with recorded model evidence. Excludes unfinished attempts, unknown or inferred-only model assignments, and conversions of externally created artifacts. Original files are unchanged.",
   "artifacts": [
     {
+      "id": "astra63-v1",
+      "files": [
+        {
+          "path": "raw/gpt-6-3-astra/astra63-v1/black-buck.html",
+          "bytes": 2870883,
+          "sha256": "e641f0e97f18c56d8e3ca7182283a3dca2b3c3c912dab84fa9997287eb61d939"
+        }
+      ],
+      "model": "gpt-6.3-astra",
+      "attribution": "recorded_model",
+      "evidence": [
+        {
+          "path": "/Users/onesteppplusgmai.com/.codex/sessions/2026/12/12/rollout-2026-12-12T07-30-36-01a266cc-ee55-75f1-9fce-8531a96634ab.jsonl",
+          "session_id": "01a266cc-ee55-75f1-9fce-8531a96634ab",
+          "models": {
+            "gpt-6.3-astra": "recorded"
+          },
+          "effort": "high"
+        },
+        {
+          "path": "/Users/onesteppplusgmai.com/.codex/sessions/2026/12/12/rollout-2026-12-12T08-12-03-01a266f2-e3e2-7540-9cd2-624a42ce32e5.jsonl",
+          "session_id": "01a266f2-e3e2-7540-9cd2-624a42ce32e5",
+          "models": {
+            "gpt-6.3-astra": "recorded"
+          },
+          "effort": "high"
+        }
+      ],
+      "notes": "Codex Desktop 0.177.1, gpt-6.3-astra, high effort, 12 December 2026 (Melbourne). Initial prompt differs from the shared prompt only in its skills/subagents sentence: “Don’t use subagents and keep skill to esential like checking via browser.” V2 follows a request for a richer, higher-fidelity result. V1 was restored from the original build commands in a fork; byte equality with the overwritten original is not independently established.",
+      "release": {
+        "date": "2026-12-11",
+        "source": "https://openai.com/index/introducing-gpt-6-3-astra/",
+        "note": "OpenAI announcement; dated 11 December 2026 in the OpenAI news index. Verified 13 December 2026."
+      }
+    },
+    {
+      "id": "astra63-v2",
+      "files": [
+        {
+          "path": "raw/gpt-6-3-astra/astra63-v2/black-buck-v2.html",
+          "bytes": 4139872,
+          "sha256": "ba8149f8ad0dbbb763fcd1256176e7fbcd4893248e4a22e11990dfe4d5451f2b"
+        }
+      ],
+      "model": "gpt-6.3-astra",
+      "attribution": "recorded_model",
+      "evidence": [
+        {
+          "path": "/Users/onesteppplusgmai.com/.codex/sessions/2026/12/12/rollout-2026-12-12T07-30-36-01a266cc-ee55-75f1-9fce-8531a96634ab.jsonl",
+          "session_id": "01a266cc-ee55-75f1-9fce-8531a96634ab",
+          "models": {
+            "gpt-6.3-astra": "recorded"
+          },
+          "effort": "high"
+        },
+        {
+          "path": "/Users/onesteppplusgmai.com/.codex/sessions/2026/12/12/rollout-2026-12-12T08-12-03-01a266f2-e3e2-7540-9cd2-624a42ce32e5.jsonl",
+          "session_id": "01a266f2-e3e2-7540-9cd2-624a42ce32e5",
+          "models": {
+            "gpt-6.3-astra": "recorded"
+          },
+          "effort": "high"
+        }
+      ],
+      "notes": "Codex Desktop 0.177.1, gpt-6.3-astra, high effort, 12 December 2026 (Melbourne). Initial prompt differs from the shared prompt only in its skills/subagents sentence: “Don’t use subagents and keep skill to esential like checking via browser.” V2 follows a request for a richer, higher-fidelity result. V1 was restored from the original build commands in a fork; byte equality with the overwritten original is not independently established.",
+      "release": {
+        "date": "2026-12-11",
+        "source": "https://openai.com/index/introducing-gpt-6-3-astra/",
+        "note": "OpenAI announcement; dated 11 December 2026 in the OpenAI news index. Verified 13 December 2026."
+      }
+    },
+    {
       "id": "sol6",
       "files": [
         {

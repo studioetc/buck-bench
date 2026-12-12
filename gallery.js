@@ -1,6 +1,11 @@
 // First-party release/availability records researched by GPT-5.6 Terra on 2026-09-07.
 // Dates reflect the official launch; private partner previews are excluded.
 const modelReleases = {
+  "GPT-6.3 Astra": {
+    "date": "2026-12-11",
+    "source": "https://openai.com/index/introducing-gpt-6-3-astra/",
+    "note": "OpenAI announcement; dated 11 December 2026 in the OpenAI news index. Verified 13 December 2026."
+},
   "GPT-6 Sol": {
     "date": "2026-09-22",
     "source": "https://developers.openai.com/api/docs/changelog",
@@ -129,6 +134,9 @@ const modelReleases = {
 };
 
 const artifacts = [
+  {"id": "astra63-v1", "model": "GPT-6.3 Astra", "title": "Original map simulation", "file": "raw/gpt-6-3-astra/astra63-v1/black-buck.html", "relation": "Restored first version", "note": "High effort in Codex Desktop. Original map version restored from build commands in a fork. Initial prompt permits essential browser-checking skills."},
+  {"id": "astra63-v2", "model": "GPT-6.3 Astra", "title": "Cinematic 3D simulation", "file": "raw/gpt-6-3-astra/astra63-v2/black-buck-v2.html", "relation": "Follow-up revision", "note": "Same run at high effort, after a follow-up asking for a richer, higher-fidelity result."},
+
   {id:'sol6',model:'GPT-6 Sol',title:'Refuelling relay',file:'raw/gpt-6-sol/sol6/index.html',relation:'Independent run',note:'Single-prompt build at xhigh effort in the Codex terminal app, 19 November 2026; checked its page with Playwright screenshots.'},
   {id:'gpt55',model:'GPT-5.5',title:'Arena build',file:'raw/gpt-5.5/gpt55/index.html',relation:'Arena run',note:'Arena battle on 17 July 2026 (gpt-5.5-xhigh side, identified by the user from the Arena chat). Built from the downloaded Vite source.'},
   {id:'gemini31pro',model:'Gemini 3.1 Pro',title:'Arena build',file:'raw/gemini-3.1-pro/gemini31pro/index.html',relation:'Arena run',note:'Arena chat from 17 July 2026; model gemini-3.1-pro identified by the user from the Arena chat. Built from the downloaded Vite source.'},
