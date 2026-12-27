@@ -218,3 +218,9 @@ TL;DR: 18 simulation artifacts retained, including the user-confirmed GPT-Sol 6.
 - `opus56-v2`: cinematic film-and-map follow-up, button 2.
 - Claude Code 2.1.358 (CLI), claude-opus-5-6, high effort, 27 December 2026 (Melbourne), normal user setup rather than the clean-run flags. Initial prompt differs from the shared prompt only in its skills/subagents sentence: “Don't use subagents and keep skill to esential like checking via browser.” No subagent or Skill tool calls are recorded; pages were checked with agent-browser. V2 follows this prompt in the same session: “please continue - i want you crete something more impressive, perhaps high fidality, perhaps showing more impressive stuff, perhaps showing more drama of the mission as a whole. It should still be readable. Leave v1 in place and iterate up on v2.” Both files are original bytes; nothing was restored.
 - The original JSONL is copied unchanged into the gitignored `sessions/opus56/`; the session ID and output SHA-256 hashes are recorded in `inventory.json`.
+
+## Claude Sonnet 5.6 — added 28 December 2026
+
+- `sonnet56`: refuelling cascade, single output.
+- Claude Code 2.1.358 (CLI), claude-sonnet-5-6, high effort, 28 December 2026 (Melbourne), normal user setup rather than the clean-run flags. Prompt differs from the shared prompt only in its skills/subagents sentence: “Don't use subagents and keep skill to esential like checking via browser.” One Skill call (agent-browser), no subagents. Single prompt, original bytes. The run's build sources are kept locally in the gitignored sessions/sonnet56/src/.
+- The original JSONL is copied unchanged into the gitignored `sessions/sonnet56/`; the session ID and output SHA-256 hash are recorded in `inventory.json`.

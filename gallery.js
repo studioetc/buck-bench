@@ -1,6 +1,11 @@
 // First-party release/availability records researched by GPT-5.6 Terra on 2026-09-07.
 // Dates reflect the official launch; private partner previews are excluded.
 const modelReleases = {
+  "Claude Sonnet 5.6": {
+    "date": "2026-12-21",
+    "source": "https://www.anthropic.com/news/claude-opus-5-6",
+    "note": "Joint Opus 5.6 and Sonnet 5.6 announcement from Anthropic, dated 21 December 2026. Verified 28 December 2026."
+  },
   "Claude Opus 5.6": {
     "date": "2026-12-21",
     "source": "https://www.anthropic.com/news/claude-opus-5-6",
@@ -139,6 +144,7 @@ const modelReleases = {
 };
 
 const artifacts = [
+  {id:'sonnet56',model:'Claude Sonnet 5.6',title:'Refuelling cascade',file:'raw/claude-sonnet-5-6/sonnet56/black-buck.html',relation:'Independent run',note:'Single-prompt build at high effort in Claude Code; researched and checked its page with agent-browser. Prompt permits essential browser-checking skills.'},
   {id:'opus56-v1',model:'Claude Opus 5.6',title:'Refuelling globe',file:'raw/claude-opus-5-6/opus56-v1/black-buck-refuelling.html',relation:'Original',note:'First output at high effort in Claude Code. Initial prompt permits essential browser-checking skills.'},
   {id:'opus56-v2',model:'Claude Opus 5.6',title:'Cinematic film and map',file:'raw/claude-opus-5-6/opus56-v2/black-buck-refuelling-v2.html',relation:'Follow-up revision',note:'Same session at high effort, after a follow-up asking for a more impressive, higher-fidelity result.'},
   {"id": "astra63-v1", "model": "GPT-6.3 Astra", "title": "Original map simulation", "file": "raw/gpt-6-3-astra/astra63-v1/black-buck.html", "relation": "Restored first version", "note": "High effort in Codex Desktop. Original map version restored from build commands in a fork. Initial prompt permits essential browser-checking skills."},

@@ -4,6 +4,40 @@
   "scope": "Local inventory of simulations created in-session with recorded model evidence. Excludes unfinished attempts, unknown or inferred-only model assignments, and conversions of externally created artifacts. Original files are unchanged.",
   "artifacts": [
     {
+      "id": "sonnet56",
+      "files": [
+        {
+          "path": "raw/claude-sonnet-5-6/sonnet56/black-buck.html",
+          "bytes": 275639,
+          "sha256": "677598bbbf0b821354cd356817a3d3b2cc146eb2e91743c4ef44dc6567fe02c6"
+        }
+      ],
+      "model": "claude-sonnet-5-6",
+      "attribution": "recorded_model",
+      "evidence": [
+        {
+          "path": "/Users/onesteppplusgmai.com/.claude/projects/-Users-onesteppplusgmai-com-Dev-Clean/9aa74bf9-9d39-4f41-8593-cc7c8e3f8f36.jsonl",
+          "session_id": "9aa74bf9-9d39-4f41-8593-cc7c8e3f8f36",
+          "models": {
+            "claude-sonnet-5-6": 100
+          },
+          "model_evidence": [
+            {
+              "line": 47,
+              "model": "claude-sonnet-5-6"
+            }
+          ],
+          "effort": "high"
+        }
+      ],
+      "notes": "Claude Code 2.1.358 (CLI), claude-sonnet-5-6, high effort, 28 December 2026 (Melbourne), normal user setup rather than the clean-run flags. Prompt differs from the shared prompt only in its skills/subagents sentence: “Don't use subagents and keep skill to esential like checking via browser.” One Skill call (agent-browser), no subagents. Single prompt, original bytes. The run's build sources are kept locally in the gitignored sessions/sonnet56/src/.",
+      "release": {
+        "date": "2026-12-21",
+        "source": "https://www.anthropic.com/news/claude-opus-5-6",
+        "note": "Joint Opus 5.6 and Sonnet 5.6 announcement from Anthropic, dated 21 December 2026. Verified 28 December 2026."
+      }
+    },
+    {
       "id": "opus56-v1",
       "files": [
         {
