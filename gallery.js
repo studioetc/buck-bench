@@ -1,6 +1,11 @@
 // First-party release/availability records researched by GPT-5.6 Terra on 2026-09-07.
 // Dates reflect the official launch; private partner previews are excluded.
 const modelReleases = {
+  "Claude Opus 5.6": {
+    "date": "2026-12-21",
+    "source": "https://www.anthropic.com/news/claude-opus-5-6",
+    "note": "Anthropic announcement dated 21 December 2026; the Claude Platform release notes give the same date. Verified 28 December 2026."
+  },
   "GPT-6.3 Astra": {
     "date": "2026-12-11",
     "source": "https://openai.com/index/introducing-gpt-6-3-astra/",
@@ -134,6 +139,8 @@ const modelReleases = {
 };
 
 const artifacts = [
+  {id:'opus56-v1',model:'Claude Opus 5.6',title:'Refuelling globe',file:'raw/claude-opus-5-6/opus56-v1/black-buck-refuelling.html',relation:'Original',note:'First output at high effort in Claude Code. Initial prompt permits essential browser-checking skills.'},
+  {id:'opus56-v2',model:'Claude Opus 5.6',title:'Cinematic film and map',file:'raw/claude-opus-5-6/opus56-v2/black-buck-refuelling-v2.html',relation:'Follow-up revision',note:'Same session at high effort, after a follow-up asking for a more impressive, higher-fidelity result.'},
   {"id": "astra63-v1", "model": "GPT-6.3 Astra", "title": "Original map simulation", "file": "raw/gpt-6-3-astra/astra63-v1/black-buck.html", "relation": "Restored first version", "note": "High effort in Codex Desktop. Original map version restored from build commands in a fork. Initial prompt permits essential browser-checking skills."},
   {"id": "astra63-v2", "model": "GPT-6.3 Astra", "title": "Cinematic 3D simulation", "file": "raw/gpt-6-3-astra/astra63-v2/black-buck-v2.html", "relation": "Follow-up revision", "note": "Same run at high effort, after a follow-up asking for a richer, higher-fidelity result."},
 
@@ -195,6 +202,7 @@ const chronological = [...groups];
 
 // User-requested opening lineup; remaining models retain release-date order.
 const openingModels = [
+  'Claude Opus 5.6',
   'Claude Opus 5.5',
   'Claude Fable 5',
   'GPT-6.3 Astra',

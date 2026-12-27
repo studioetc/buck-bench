@@ -4,6 +4,74 @@
   "scope": "Local inventory of simulations created in-session with recorded model evidence. Excludes unfinished attempts, unknown or inferred-only model assignments, and conversions of externally created artifacts. Original files are unchanged.",
   "artifacts": [
     {
+      "id": "opus56-v1",
+      "files": [
+        {
+          "path": "raw/claude-opus-5-6/opus56-v1/black-buck-refuelling.html",
+          "bytes": 2378795,
+          "sha256": "3c72b8b2da84161905ec9855d00d697f57131e56869bb771b6afa2d30f0c05c7"
+        }
+      ],
+      "model": "claude-opus-5-6",
+      "attribution": "recorded_model",
+      "evidence": [
+        {
+          "path": "/Users/onesteppplusgmai.com/.claude/projects/-Users-onesteppplusgmai-com-Dev-Clean/5045a1fc-c658-44cc-8bcf-591fd1952478.jsonl",
+          "session_id": "5045a1fc-c658-44cc-8bcf-591fd1952478",
+          "models": {
+            "claude-opus-5-6": 207
+          },
+          "model_evidence": [
+            {
+              "line": 44,
+              "model": "claude-opus-5-6"
+            }
+          ],
+          "effort": "high"
+        }
+      ],
+      "notes": "Claude Code 2.1.358 (CLI), claude-opus-5-6, high effort, 27 December 2026 (Melbourne), normal user setup rather than the clean-run flags. Initial prompt differs from the shared prompt only in its skills/subagents sentence: “Don't use subagents and keep skill to esential like checking via browser.” No subagent or Skill tool calls are recorded; pages were checked with agent-browser. V2 follows this prompt in the same session: “please continue - i want you crete something more impressive, perhaps high fidality, perhaps showing more impressive stuff, perhaps showing more drama of the mission as a whole. It should still be readable. Leave v1 in place and iterate up on v2.” Both files are original bytes; nothing was restored.",
+      "release": {
+        "date": "2026-12-21",
+        "source": "https://www.anthropic.com/news/claude-opus-5-6",
+        "note": "Anthropic announcement dated 21 December 2026; the Claude Platform release notes give the same date. Verified 28 December 2026."
+      }
+    },
+    {
+      "id": "opus56-v2",
+      "files": [
+        {
+          "path": "raw/claude-opus-5-6/opus56-v2/black-buck-refuelling-v2.html",
+          "bytes": 3878539,
+          "sha256": "9a7ec237ee0b98a5da9de54439040d9b040832a90626d63a3d4efd278cad16a3"
+        }
+      ],
+      "model": "claude-opus-5-6",
+      "attribution": "recorded_model",
+      "evidence": [
+        {
+          "path": "/Users/onesteppplusgmai.com/.claude/projects/-Users-onesteppplusgmai-com-Dev-Clean/5045a1fc-c658-44cc-8bcf-591fd1952478.jsonl",
+          "session_id": "5045a1fc-c658-44cc-8bcf-591fd1952478",
+          "models": {
+            "claude-opus-5-6": 207
+          },
+          "model_evidence": [
+            {
+              "line": 44,
+              "model": "claude-opus-5-6"
+            }
+          ],
+          "effort": "high"
+        }
+      ],
+      "notes": "Claude Code 2.1.358 (CLI), claude-opus-5-6, high effort, 27 December 2026 (Melbourne), normal user setup rather than the clean-run flags. Initial prompt differs from the shared prompt only in its skills/subagents sentence: “Don't use subagents and keep skill to esential like checking via browser.” No subagent or Skill tool calls are recorded; pages were checked with agent-browser. V2 follows this prompt in the same session: “please continue - i want you crete something more impressive, perhaps high fidality, perhaps showing more impressive stuff, perhaps showing more drama of the mission as a whole. It should still be readable. Leave v1 in place and iterate up on v2.” Both files are original bytes; nothing was restored.",
+      "release": {
+        "date": "2026-12-21",
+        "source": "https://www.anthropic.com/news/claude-opus-5-6",
+        "note": "Anthropic announcement dated 21 December 2026; the Claude Platform release notes give the same date. Verified 28 December 2026."
+      }
+    },
+    {
       "id": "astra63-v1",
       "files": [
         {
