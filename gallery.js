@@ -197,10 +197,10 @@ groups.sort((a, b) => {
   return bDate.localeCompare(aDate) || a.model.localeCompare(b.model);
 });
 
-// Pure release-date order, kept for the "Grouped by model" view (pins don't apply there).
+// Pure release-date order, used by the "Release date" and "Grouped by model" views.
 const chronological = [...groups];
 
-// User-requested opening lineup; remaining models retain release-date order.
+// "Featured" (default) view: user-requested opening lineup, then release-date order.
 const openingModels = [
   'Claude Opus 5.6',
   'Claude Opus 5.5',
@@ -322,12 +322,12 @@ groups.forEach((group, groupIndex) => {
 document.querySelector('#model-count').textContent = groups.length;
 document.querySelector('#artifact-count').textContent = artifacts.length;
 
-// Gallery filters and order. State lives in the URL hash: #family=claude&line=opus&order=grouped
+// Gallery filters and order. State lives in the URL hash: #family=claude&line=opus&order=date
 const familyFilter = document.querySelector('#family-filter');
 const lineFilter = document.querySelector('#line-filter');
 const orderToggle = document.querySelector('#order-toggle');
 const orderNote = document.querySelector('.gallery-order');
-const state = { family: 'all', line: 'all', order: 'date' };
+const state = { family: 'all', line: 'all', order: 'featured' };
 const tally = (list) => ({ models: list.length, outputs: list.reduce((sum, group) => sum + group.artifacts.length, 0) });
 const plural = (n, word) => `${n} ${word}${n === 1 ? '' : 's'}`;
 
@@ -358,6 +358,7 @@ const lineButtons = [
       claudeGroups.filter((group) => lineFor(group.model) === line).length))
 ];
 const orderButtons = [
+  makeChip(orderToggle, 'family-chip order-chip', 'order', 'featured', 'Featured'),
   makeChip(orderToggle, 'family-chip order-chip', 'order', 'date', 'Release date'),
   makeChip(orderToggle, 'family-chip order-chip', 'order', 'grouped', 'Grouped by model')
 ];
@@ -371,7 +372,7 @@ orderButtons.forEach((button) => button.addEventListener('click', () => setState
 function normalise() {
   if (!familyButtons.some((button) => button.dataset.family === state.family)) state.family = 'all';
   if (state.family !== 'claude' || !lineButtons.some((button) => button.dataset.line === state.line)) state.line = 'all';
-  if (state.order !== 'grouped') state.order = 'date';
+  if (!orderButtons.some((button) => button.dataset.order === state.order)) state.order = 'featured';
 }
 
 function render() {
@@ -387,7 +388,7 @@ function render() {
     && (line === 'all' || lineFor(group.model).slug === line);
   const ordered = order === 'grouped'
     ? [...chronological].sort((a, b) => modelLines.indexOf(lineFor(a.model)) - modelLines.indexOf(lineFor(b.model)))
-    : groups;
+    : order === 'date' ? chronological : groups;
 
   gallery.querySelectorAll('.group-heading').forEach((heading) => heading.remove());
   let currentLine = null;
@@ -410,9 +411,11 @@ function render() {
   const filtered = shown.models !== groups.length;
   document.querySelector('#model-count').textContent = filtered ? `${shown.models} of ${groups.length}` : groups.length;
   document.querySelector('#artifact-count').textContent = filtered ? `${shown.outputs} of ${artifacts.length}` : artifacts.length;
-  orderNote.textContent = order === 'grouped'
-    ? 'Grouped by model line · newest first within each'
-    : 'Newest releases first · manual placements included';
+  orderNote.textContent = {
+    featured: 'Featured models first · then newest releases',
+    date: 'Newest releases first',
+    grouped: 'Grouped by model line · newest first within each'
+  }[order];
 }
 
 function setState(changes) {
@@ -421,7 +424,7 @@ function setState(changes) {
   const params = new URLSearchParams();
   if (state.family !== 'all') params.set('family', state.family);
   if (state.line !== 'all') params.set('line', state.line);
-  if (state.order !== 'date') params.set('order', state.order);
+  if (state.order !== 'featured') params.set('order', state.order);
   const hash = params.toString();
   history.replaceState(null, '', `${location.pathname}${location.search}${hash ? `#${hash}` : ''}`);
 }
@@ -433,7 +436,7 @@ function readHash() {
   Object.assign(state, {
     family: params.get('family') || 'all',
     line: params.get('line') || 'all',
-    order: params.get('order') || 'date'
+    order: params.get('order') || 'featured'
   });
   return true;
 }
