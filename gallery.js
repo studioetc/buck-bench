@@ -117,9 +117,9 @@ const modelReleases = {
     "note": "Generally available on the announcement date."
   },
   "Kimi K3": {
-    "date": null,
-    "source": "https://www.kimi.ai/blog/kimi-k3",
-    "note": "Official post announces availability but has no verified publication date. Evaluation and planned weights dates are not treated as release dates."
+    "date": "2026-07-16",
+    "source": "https://english.beijing.gov.cn/latest/news/202607/t20260718_4769700.html",
+    "note": "Launch date set by the user and supported by the linked Beijing government report; the official Kimi post is undated. Open weights followed on 27 July. Checked 28 December 2026."
   },
   "GLM-5.3": {
     "date": "2026-08-18",
